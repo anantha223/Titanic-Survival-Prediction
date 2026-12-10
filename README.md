@@ -1,79 +1,17 @@
-**🚢 Titanic Survival Prediction**
-**📌 Overview**
+# Titanic Survival Prediction
 
-This project predicts whether a passenger survived the Titanic disaster using machine learning classification models. It analyzes historical passenger data to identify survival patterns and build predictive models.
+## Overview
+A binary classification exercise using passenger attributes to predict the historical survival label. The improved notebook compares Logistic Regression and Random Forest with preprocessing isolated inside scikit-learn pipelines.
 
-**🎯 Problem Statement**
+## Notebooks
+- [Original notebook](Titanic%20Survival%20Prediction.ipynb) — initial cleaning and classifier experiments.
+- [Professional evaluation notebook](Titanic_Classification_Professional.ipynb) — stratified holdout, training-only imputation and encoding, Logistic Regression and Random Forest comparison, accuracy, precision, recall, F1, ROC-AUC, and confusion matrix.
 
-The goal is to:
+## Dataset
+Place a Kaggle-style Titanic passenger CSV named `Titanic.csv` beside the notebook. The target may be named `Survived` or `survived`. Passenger identifiers, names, ticket numbers, and cabin text are excluded from this baseline.
 
-Predict survival (Survived / Not Survived)
-Understand key factors influencing survival
-Build an accurate classification model
-**📊 Dataset**
-Titanic dataset (commonly from Kaggle)
-Features include:
-Age
-Gender
-Passenger class (Pclass)
-Fare
-Embarked location
-**🏗️ Project Architecture**
-Raw Data (Titanic Dataset)
-        ↓
-Data Preprocessing
-(Missing Values, Cleaning)
-        ↓
-Feature Engineering
-(Encoding, New Features)
-        ↓
-Train-Test Split
-        ↓
-Model Training
-(Logistic Regression / Random Forest)
-        ↓
-Model Evaluation
-(Accuracy, Precision, Recall)
-        ↓
-Prediction Output
-(Survived / Not Survived)
-**⚙️ Approach**
-1. Data Preprocessing
-Handled missing values (Age, Embarked)
-Dropped irrelevant columns (Cabin, Ticket)
-2. Feature Engineering
-Converted categorical features:
-Gender → numerical
-Embarked → encoded
-Created new features if needed
-3. Train-Test Split
-Split dataset into training and testing sets
-4. Model Training
-Used classification models:
-Logistic Regression
-Random Forest
-5. Model Evaluation
-Evaluated using:
-Accuracy
-Precision
-Recall
-Confusion Matrix
-**📈 Results**
-Achieved good prediction accuracy
-Identified key survival factors:
-Gender (female survival higher)
-Passenger class
-Fare
-**🚀 Features**
-End-to-end ML pipeline
-Real-world historical dataset
-Feature engineering
-Model comparison
-**🛠️ Tech Stack**
-Python
-Pandas, NumPy
-Scikit-learn
-Matplotlib, Seaborn
-**▶️ How to Run**
-pip install -r requirements.txt
-python main.py
+## Run
+Open the professional notebook in Jupyter or Colab, install the dependencies, and execute all cells.
+
+## Limitations
+Results depend on the dataset version and split. This is a historical educational classification task; associations are not causal explanations.
